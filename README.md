@@ -76,6 +76,7 @@ Reading and report endpoints require `Authorization: Bearer <token>`. Readings a
 - Passwords use bcrypt hashing; authentication tokens expire after seven days and are stored in browser local storage.
 - With more time, I would add API integration tests against an isolated test database, token refresh/revocation, password reset, and frontend component tests.
 
-## Screenshots / demo
+## Screenshots / Demo
 
-Capture a short screen recording after starting the app to show signup/login, adding/editing/deleting readings, and changing the report date. (No recordings are included in this source workspace.)
+Screenshots and a 2–3 minute screen recording are
+provided as part of the assignment submission.
